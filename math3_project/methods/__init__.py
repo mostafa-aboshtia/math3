@@ -1,0 +1,1 @@
+"""Numerical methods implemented for the Math 3 project."""
